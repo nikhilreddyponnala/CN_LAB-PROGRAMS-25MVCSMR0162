@@ -1,0 +1,177 @@
+C:\Users\akhil>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Unknown adapter Local Area Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter WiFi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::c624:20a:a694:c893%8
+   IPv4 Address. . . . . . . . . . . : 172.19.31.132
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Default Gateway . . . . . . . . . : 172.19.0.1
+
+C:\Users\akhil>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : Nikhil
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : ExpressVPN TAP Adapter
+   Physical Address. . . . . . . . . : 00-FF-43-9B-72-1B
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Unknown adapter Local Area Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : ExpressVPN TUN Driver
+   Physical Address. . . . . . . . . :
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : AE-50-DE-8E-98-AF
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : EE-50-DE-8E-98-AF
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter WiFi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8821CE 802.11ac PCIe Adapter
+   Physical Address. . . . . . . . . : AC-50-DE-8E-98-AF
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::c624:20a:a694:c893%8(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.19.31.132(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Lease Obtained. . . . . . . . . . : 18 December 2026 9:41:11 AM
+   Lease Expires . . . . . . . . . . : 18 December 2026 10:41:11 AM
+   Default Gateway . . . . . . . . . : 172.19.0.1
+   DHCP Server . . . . . . . . . . . : 172.19.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 128733406
+   DHCPv6 Client DUID. . . . . . . . : 00-01-01-00-31-FB-5F-01-AC-50-DE-8E-98-AF
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\akhil>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\akhil>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\akhil>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=138ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=114ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=347ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=692ms TTL=116
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 114ms, Maximum = 692ms, Average = 322ms
+
+C:\Users\akhil>nslookup google.com
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:1017::8b
+          2404:6800:4000:1017::64
+          2404:6800:4000:1017::65
+          2404:6800:4000:1017::8a
+          192.178.193.138
+          192.178.193.113
+          192.178.193.101
+          192.178.193.100
+          192.178.193.139
+          192.178.193.102
+
+
+C:\Users\akhil>tracert google.com
+
+Tracing route to google.com [192.178.193.113]
+over a maximum of 30 hops:
+
+  1    27 ms     8 ms    10 ms  172.19.0.1
+  2    30 ms    26 ms    21 ms  static-14-192-0-209.ctrls.in [14.192.0.209]
+  3    85 ms    86 ms   113 ms  198.18.54.12
+  4     *        *        *     Request timed out.
+  5     *        *      187 ms  10.127.45.23
+  6     *       50 ms   708 ms  198.18.5.249
+  7     *        *        *     Request timed out.
+  8   136 ms   422 ms   195 ms  192.178.69.242
+  9   859 ms  2312 ms   172 ms  ly-in-f113.1e100.net [192.178.193.113]
+
+Trace complete.
+
+C:\Users\akhil>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+N/A                 Media disconnected
+AC-50-DE-8E-98-AF   \Device\Tcpip_{57AFFD1B-B40F-490F-BBBF-0D2B5917660C}
+00-FF-43-9B-72-1B   Media disconnected
